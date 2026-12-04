@@ -1,0 +1,36 @@
+{
+  "name": "candor-interview-assistant",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev --port 8889",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "@google/genai": "^3.7.0",
+    "@netlify/neon": "^1.0.0",
+    "@netlify/identity-widget": "^1.15.0",
+    "@netlify/server": "^0.1.6",
+    "lucide-react": "^1.87.0",
+    "mammoth": "^1.8.0",
+    "pdfjs-dist": "^4.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

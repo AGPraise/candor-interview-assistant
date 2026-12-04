@@ -1,0 +1,12 @@
+{
+  "name": "Candor — Interview Assistant",
+  "short_name": "Candor",
+  "description": "Honest, human-sounding interview answers and mock interviews, by voice or text.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3ede1",
+  "theme_color": "#1f2a24",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
